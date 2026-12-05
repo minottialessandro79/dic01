@@ -5,7 +5,7 @@ public class ClockTest {
 	public static void main(String[] args) {
 		Clock myClock = new Clock();
 		
-		myClock.orario = 10.56;
+		myClock.orario = 11.59;
 		
 		myClock.displayPartOfDay();
 
