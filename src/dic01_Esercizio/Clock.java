@@ -5,16 +5,20 @@ public class Clock {
 	
 	public void displayPartOfDay() {
 		
-		if (orario >= 6.00 && orario <= 12.00) {
-			System.out.println(orario + " Mattina");
-		} else if (orario >= 12.00 && orario < 18.00) {
-			System.out.println(orario + " Pomeriggio");
-		} else if (orario >= 18.00 && orario < 23.00) {
-            System.out.println(orario + " Sera");
-        } else if ((orario >= 23.00 && orario <= 23.59) || (orario >= 0.00 && orario < 6.00)) {
-            System.out.println(orario + " Notte");
-        } else {
-        	System.out.println("Orario inesistente, inserisci altri valori!");
-        }
+		if (orario < 0 || orario >= 24 || (orario * 100) % 100 >= 60) {
+	            System.out.println("Orario inesistente");
+	        }
+	        else if (orario >= 6.00 && orario < 12.00) {
+	            System.out.println("Mattina");
+	        }
+	        else if (orario >= 12.00 && orario < 18.00) {
+	            System.out.println("Pomeriggio");
+	        }
+	        else if (orario >= 18.00 && orario < 23.00) {
+	            System.out.println("Sera");
+	        }
+	        else {
+	            System.out.println("Notte");
+	        }
 	}
 }
